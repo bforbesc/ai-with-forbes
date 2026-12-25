@@ -27,6 +27,7 @@ Books, courses, articles, podcasts, and videos I recommend for understanding and
 | <img src="../assets/resource-icons/anthropic.svg" width="28" height="28" alt="Anthropic"> **[Anthropic Engineering](https://www.anthropic.com/engineering)** | Technical articles on building AI systems, agents, tools, context, and evaluation. |
 | <img src="../assets/resource-icons/anthropic.svg" width="28" height="28" alt="Anthropic"> **[Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)** | Anthropic's article on agent and workflow patterns: prompt chaining, routing, parallel steps, and model-directed tool use. |
 | <img src="../assets/resource-icons/anthropic.svg" width="28" height="28" alt="Anthropic"> **[Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)** | Deciding what goes into a limited context window. |
+| 🔌 **[Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro)** | The open standard for connecting AI applications to tools and data. |
 | <img src="../assets/resource-icons/anthropic.svg" width="28" height="28" alt="Anthropic"> **[Scaling Managed Agents](https://www.anthropic.com/research/managed-agents)** | Decoupling the brain of an agent from its hands. |
 | <img src="../assets/resource-icons/anthropic.svg" width="28" height="28" alt="Anthropic"> **[When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement)**<br>Favaro and Clark | How AI is taking on more of AI development, and what that could lead to. |
 | 🛠️ **[What We've Learned From A Year of Building with LLMs](https://applied-llms.org/)**<br>Yan, Bischof, Frye, Husain, Liu and Shankar | Practical lessons on prompting, retrieval, evaluation, and product strategy. |
@@ -59,6 +60,7 @@ Books, courses, articles, podcasts, and videos I recommend for understanding and
 | Resource | Coverage |
 |---|---|
 | 🎧 **[Lenny's Podcast](https://www.lennysnewsletter.com/podcast)**<br>Lenny Rachitsky | Interviews with product leaders on building and launching products, including AI products. |
+| 🎧 **[Latent Space](https://www.latent.space)** | Podcast and newsletter by and for AI engineers. |
 
 ## 🎬 Videos & interactive
 
@@ -68,6 +70,7 @@ Books, courses, articles, podcasts, and videos I recommend for understanding and
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[3Blue1Brown](https://www.youtube.com/@3blue1brown)** | Visual explanations of mathematics, including linear algebra, calculus, neural networks, and transformers. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[LLMs Simply & Clearly Explained](https://www.youtube.com/watch?v=AsNTP8Kwu80&list=PLYhRPCyrSUlpqhQZ8xG1Lqo-Oy8UyOI7Y)** | Videos I've brought together to explain the mathematical ideas behind large language models. The videos belong to their respective creators. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI)**<br>Andrej Karpathy | How these models are trained and why they behave as they do. About 3.5 hours. |
+| <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html)**<br>Andrej Karpathy | Building neural networks from scratch in code, from backpropagation to a small GPT. Assumes basic Python. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[AI Engineer](https://www.youtube.com/@aiDotEngineer)** | Talks from conferences for AI engineers. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[How always-on agents work](https://www.youtube.com/watch?v=L1OBRtfPS34)**<br>Stanford CS146S | The product and infrastructure behind an always-on agent. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[The Thinking Game](https://www.youtube.com/watch?v=d95J8yzvjbQ)** | Documentary on Demis Hassabis, DeepMind, and AlphaFold. |
