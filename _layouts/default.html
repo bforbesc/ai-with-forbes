@@ -50,7 +50,7 @@
       </section>
       <div class="with-nav">
         <nav class="section-nav" aria-label="On this page"><ul></ul></nav>
-        <div id="content">{{ content | replace: '../README.md', 'https://github.com/bforbesc/ai-with-forbes' }}</div>
+        <div id="content">{{ content }}</div>
       </div>
     </main>
 
@@ -66,7 +66,7 @@
     </footer>
 
     <script>
-      // Turns the README's headings and two-column tables into the website's
+      // Turns the headings and two-column tables into the website's
       // sections and entries. Without JavaScript the plain tables still show.
       const content = document.getElementById('content');
       const index = document.querySelector('.section-nav ul');
@@ -78,7 +78,7 @@
         return el;
       };
 
-      // Each section's README emoji becomes a line icon in the website's style.
+      // Each section's emoji becomes a line icon in the website's style.
       // One that is not listed here gets the document icon.
       const ICONS = {
         '📚': 'book-open',
@@ -98,9 +98,6 @@
         el.innerHTML = `<svg viewBox="0 0 24 24"><use href="{{ '/assets/site/icons.svg' | relative_url }}#${ICONS[emoji] ?? 'file-text'}"/></svg>`;
         return el;
       };
-
-      // The header above already says what comes before the first section.
-      while (content.firstChild && content.firstChild.nodeName !== 'H2') content.firstChild.remove();
 
       content.querySelectorAll('table').forEach((table) => {
         const list = make('div', '');

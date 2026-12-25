@@ -21,7 +21,7 @@ Notebooks run in your browser with Google Colab, so there is nothing to install.
 
 ## 📖 Resources
 
-[Books, courses, articles, and videos I recommend →](resources/README.md)
+[Books, courses, articles, and videos I recommend →](https://bforbesc.github.io/ai-with-forbes/resources/)
 
 ---
 
