@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI resources · Bernardo Forbes Costa</title>
+    <meta name="description" content="{{ site.description }}">
+    <meta name="author" content="Bernardo Forbes Costa">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AI resources · Bernardo Forbes Costa">
+    <meta property="og:description" content="{{ site.description }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="https://bernardoforbescosta.pt/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <link rel="icon" href="{{ '/assets/site/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="stylesheet" href="{{ '/assets/site/style.css' | relative_url }}">
+    <script>
+      try {
+        const stored = localStorage.getItem('theme');
+        if (stored === 'light' || stored === 'dark') document.documentElement.dataset.theme = stored;
+      } catch (error) { /* Storage blocked: the system setting still applies. */ }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <div class="brand-row">
+          <a class="brand" href="https://bernardoforbescosta.pt/">Bernardo Forbes Costa</a>
+          <button type="button" class="theme-toggle" aria-label="Switch between light and dark">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M2 12h2M20 12h2M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+        </div>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="{{ page.url | relative_url }}" aria-current="page">Resources</a>
+          <a href="https://github.com/bforbesc/ai-with-forbes">Notebooks</a>
+          <a href="https://bernardoforbescosta.pt/media/">Media</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <section class="hero">
+        <span class="kicker">AI with Forbes</span>
+        <h1>Resources</h1>
+        <p class="lede">{{ site.description }}</p>
+      </section>
+      <div class="with-nav">
+        <nav class="section-nav" aria-label="On this page"><ul></ul></nav>
+        <div id="content">{{ content }}</div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <ul class="footer-links">
+          <li><a href="https://bernardoforbescosta.pt/">Website</a></li>
+          <li><a href="https://www.linkedin.com/in/bernardoforbescosta/" rel="me noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/bforbesc/ai-with-forbes" rel="me noopener">GitHub</a></li>
+        </ul>
+        <p>© Bernardo Forbes Costa</p>
+      </div>
+    </footer>
+
+    <script>
+      // Turns the README's headings and two-column tables into the website's
+      // sections and entries. Without JavaScript the plain tables still show.
+      const content = document.getElementById('content');
+      const index = document.querySelector('.section-nav ul');
+      const clean = (text) => text.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '').trim();
+      const make = (tag, className, ...children) => {
+        const el = document.createElement(tag);
+        el.className = className;
+        el.append(...children);
+        return el;
+      };
+
+      // The header above already says what comes before the first section.
+      while (content.firstChild && content.firstChild.nodeName !== 'H2') content.firstChild.remove();
+
+      content.querySelectorAll('table').forEach((table) => {
+        const list = make('div', '');
+        table.querySelectorAll('tbody tr').forEach((row) => {
+          const [first, second] = row.cells;
+          const link = first.querySelector('a');
+          link.remove();
+          const author = clean(first.textContent);
+          const text = document.createElement('p');
+          text.append(...second.childNodes);
+          const entry = make('article', 'entry', make('h3', '', link), text);
+          if (author) entry.prepend(make('p', 'entry-meta', author));
+          list.append(entry);
+        });
+        table.replaceWith(list);
+      });
+
+      content.querySelectorAll('h2').forEach((heading) => {
+        const name = clean(heading.textContent);
+        heading.textContent = name;
+        heading.id = name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+        const section = make('section', 'section');
+        heading.before(section);
+        while (section.nextSibling && (section.nextSibling === heading || !/^(H2|HR)$/.test(section.nextSibling.nodeName))) {
+          section.append(section.nextSibling);
+        }
+        const link = make('a', '', name);
+        link.href = '#' + heading.id;
+        index.append(make('li', '', link));
+      });
+
+      content.querySelectorAll('a[href^="http"]').forEach((link) => {
+        if (link.closest('h3')) link.classList.add('ext');
+        link.target = '_blank';
+        link.rel = 'noopener';
+      });
+
+      const links = [...index.querySelectorAll('a')];
+      const visible = new Set();
+      const observer = new IntersectionObserver((changes) => {
+        changes.forEach((c) => (c.isIntersecting ? visible.add(c.target) : visible.delete(c.target)));
+        const sections = [...content.querySelectorAll('.section')];
+        const current = sections.findIndex((s) => visible.has(s));
+        links.forEach((link, i) => link.classList.toggle('current', i === current));
+      }, { rootMargin: '-80px 0px -70% 0px' });
+      content.querySelectorAll('.section').forEach((s) => observer.observe(s));
+
+      document.querySelector('.theme-toggle').addEventListener('click', () => {
+        const root = document.documentElement;
+        const showing = root.dataset.theme ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        root.dataset.theme = showing === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch { /* Holds for this page only. */ }
+      });
+      const menu = document.querySelector('.nav-toggle');
+      menu.addEventListener('click', () => {
+        menu.setAttribute('aria-expanded', String(document.getElementById('site-nav').classList.toggle('open')));
+      });
+    </script>
+  </body>
+</html>
