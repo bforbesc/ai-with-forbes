@@ -2,6 +2,8 @@
 
 My home for teaching AI: hands-on material to understand how AI works and build with it.
 
+<a href="https://bforbesc.github.io/ai-with-forbes/resources/"><img src="assets/resources-card.svg" alt="Open the resources page: books, courses, articles and videos I recommend" width="100%"></a>
+
 ## 🎓 Modules
 
 | Module | What you learn |
@@ -18,10 +20,6 @@ My home for teaching AI: hands-on material to understand how AI works and build 
 | **Model fine-tuning** | Teach a tiny open model the hotel's voice, and see what fine-tuning does not change. [Resulting model](https://huggingface.co/bforbesc/smollm2-135m-hotel-silencio) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bforbesc/ai-with-forbes/blob/main/notebooks/genai-day/model_finetuning.ipynb) | A T4 GPU runtime in Colab |
 
 Notebooks run in your browser with Google Colab, so there is nothing to install. Keep API keys out of shared notebooks.
-
-## 📖 Resources
-
-[Books, courses, articles, and videos I recommend →](https://bforbesc.github.io/ai-with-forbes/resources/)
 
 ---
 

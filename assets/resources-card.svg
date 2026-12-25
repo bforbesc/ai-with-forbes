@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="190" viewBox="0 0 1280 190" role="img" aria-labelledby="title">
+  <title id="title">Resources: the books, courses, articles and videos I recommend</title>
+  <rect width="1280" height="190" rx="12" fill="#067a38"/>
+  <g font-family="'IBM Plex Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#ffffff">
+    <text x="58" y="88" font-size="50" font-weight="600" letter-spacing="-1.5">Resources</text>
+    <text x="58" y="142" font-size="31" letter-spacing="-1">Books, courses, articles and videos I recommend</text>
+  </g>
+  <path d="M1150 95h64M1188 69l26 26-26 26" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
