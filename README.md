@@ -1,13 +1,12 @@
 <img src="assets/banner.svg" alt="AI with Forbes" width="100%">
 
-Teaching material for the AI modules I teach: hands-on notebooks that go from how a language model reads text to building, testing, and shipping AI systems.
+My home for teaching AI: hands-on material to understand how AI works and build with it.
 
 ## 🎓 Modules
 
-| Module | What you learn | Status |
-|---|---|---|
-| **[Generative AI & AI Agents](notebooks/genai-day/)** | Build an assistant for a fictional hotel: tokens, prompting, retrieval (RAG), tools, agents, prompt injection, and fine-tuning | Available |
-| **AI Engineering** | Taking AI applications from a working demo to a reliable system | In preparation |
+| Module | What you learn |
+|---|---|
+| **[Generative AI & AI Agents](notebooks/genai-day/)** | Build an assistant for a fictional hotel: tokens, prompting, retrieval (RAG), tools, agents, prompt injection, and fine-tuning |
 
 ## 📓 Notebooks
 
