@@ -346,30 +346,6 @@ code {
   vertical-align: 1px;
 }
 
-.site-nav {
-  display: flex;
-  align-items: center;
-  gap: var(--s4);
-}
-
-.site-nav a {
-  font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  letter-spacing: 0.01em;
-  color: var(--muted);
-  border-bottom: 0;
-  padding: var(--s1) 0;
-}
-
-.site-nav a:hover {
-  color: var(--ink);
-}
-
-.site-nav a[aria-current='page'] {
-  color: var(--ink);
-  box-shadow: inset 0 -1px 0 var(--accent);
-}
-
 /* Shows the theme you would switch *to*: a moon while light, a sun while dark.
    The three blocks mirror how the tokens themselves are declared, so the icon
    is right whether the theme came from the system or from a click. */
@@ -428,18 +404,6 @@ code {
   display: block;
 }
 
-.nav-toggle {
-  display: none;
-  font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  background: transparent;
-  color: var(--ink);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius-sm);
-  padding: 0.45rem 0.75rem;
-  cursor: pointer;
-}
-
 @media (max-width: 47rem) {
   /* Sections breathe less on a phone: 4rem above and below a heading eats
      most of a screen before any content shows. */
@@ -456,22 +420,6 @@ code {
   }
   .brand {
     font-size: 0.8125rem;
-  }
-  .nav-toggle {
-    display: block;
-    margin-left: auto;
-  }
-  .site-nav {
-    display: none;
-    width: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--s3);
-    padding: var(--s3) 0 var(--s4);
-    border-top: 1px solid var(--line);
-  }
-  .site-nav.open {
-    display: flex;
   }
 }
 

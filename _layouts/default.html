@@ -33,12 +33,6 @@
             <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
           </button>
         </div>
-        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-        <nav id="site-nav" class="site-nav" aria-label="Main">
-          <a href="{{ page.url | relative_url }}" aria-current="page">Resources</a>
-          <a href="https://github.com/bforbesc/ai-with-forbes">Notebooks</a>
-          <a href="https://bernardoforbescosta.pt/media/">Media</a>
-        </nav>
       </div>
     </header>
 
@@ -150,10 +144,6 @@
         const showing = root.dataset.theme ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
         root.dataset.theme = showing === 'dark' ? 'light' : 'dark';
         try { localStorage.setItem('theme', root.dataset.theme); } catch { /* Holds for this page only. */ }
-      });
-      const menu = document.querySelector('.nav-toggle');
-      menu.addEventListener('click', () => {
-        menu.setAttribute('aria-expanded', String(document.getElementById('site-nav').classList.toggle('open')));
       });
     </script>
   </body>
