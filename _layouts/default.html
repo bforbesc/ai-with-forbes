@@ -78,6 +78,38 @@
         return el;
       };
 
+      // Each README emoji becomes a line icon in the website's style. An emoji
+      // that is not listed here, or none at all, gets the document icon.
+      const ICONS = {
+        '🎓': 'graduation-cap',
+        '🧠': 'brain',
+        '🔌': 'plug',
+        '🛠': 'wrench',
+        '✅': 'list-checks',
+        '🧩': 'puzzle',
+        '🛡': 'shield',
+        '⚠': 'triangle-alert',
+        '📈': 'chart-line',
+        '🏟': 'trophy',
+        '📡': 'radio',
+        '🎧': 'headphones',
+        '🧊': 'box',
+      };
+      const iconFor = (cell) => {
+        const logo = cell.querySelector('img');
+        // O'Reilly's logo is a long word, unreadable this small: a book instead.
+        const book = logo?.alt === "O'Reilly";
+        if (logo && !book) {
+          const el = make('span', 'entry-icon logo');
+          el.style.setProperty('--logo', `url("${logo.src}")`);
+          return el;
+        }
+        const emoji = Object.keys(ICONS).find((e) => cell.textContent.includes(e));
+        const el = make('span', 'entry-icon');
+        el.innerHTML = `<svg viewBox="0 0 24 24"><use href="{{ '/assets/site/icons.svg' | relative_url }}#${book ? 'book-open' : ICONS[emoji] ?? 'file-text'}"/></svg>`;
+        return el;
+      };
+
       // The header above already says what comes before the first section.
       while (content.firstChild && content.firstChild.nodeName !== 'H2') content.firstChild.remove();
 
@@ -85,14 +117,16 @@
         const list = make('div', '');
         table.querySelectorAll('tbody tr').forEach((row) => {
           const [first, second] = row.cells;
+          const icon = iconFor(first);
+          icon.setAttribute('aria-hidden', 'true');
           const link = first.querySelector('a');
           link.remove();
           const author = clean(first.textContent);
           const text = document.createElement('p');
           text.append(...second.childNodes);
-          const entry = make('article', 'entry', make('h3', '', link), text);
-          if (author) entry.prepend(make('p', 'entry-meta', author));
-          list.append(entry);
+          const body = make('div', '', make('h3', '', link), text);
+          if (author) body.prepend(make('p', 'entry-meta', author));
+          list.append(make('article', 'entry', icon, body));
         });
         table.replaceWith(list);
       });
