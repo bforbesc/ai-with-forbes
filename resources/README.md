@@ -2,7 +2,7 @@
 
 [← AI with Forbes](../README.md)
 
-Books, courses, articles, and videos I recommend for understanding and building with AI.
+Books, courses, articles, podcasts, and videos I recommend for understanding and building with AI.
 
 ## 📚 Books
 
@@ -51,6 +51,12 @@ Books, courses, articles, and videos I recommend for understanding and building 
 |---|---|
 | 🧠 **[The Batch — DeepLearning.AI](https://www.deeplearning.ai/the-batch/)** | Weekly AI news, research, applications, and commentary. |
 | 📡 **[AlphaSignal](https://alphasignal.ai/)** | AI developments, technical updates, and tools. |
+
+## 🎙️ Podcasts
+
+| Resource | Coverage |
+|---|---|
+| 🎧 **[Lenny's Podcast](https://www.lennysnewsletter.com/podcast)**<br>Lenny Rachitsky | Interviews with product leaders on building and launching products, including AI products. |
 
 ## 🎬 Videos & interactive
 
