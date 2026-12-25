@@ -52,10 +52,11 @@ Books, courses, articles, and videos I recommend for understanding and building 
 | 🧠 **[The Batch — DeepLearning.AI](https://www.deeplearning.ai/the-batch/)** | Weekly AI news, research, applications, and commentary. |
 | 📡 **[AlphaSignal](https://alphasignal.ai/)** | AI developments, technical updates, and tools. |
 
-## 🎬 Videos
+## 🎬 Videos & interactive
 
 | Resource | Coverage |
 |---|---|
+| 🧊 **[Transformer you can touch](https://claude.ai/artifact/SZuxHEKWBDoScmaxQXgvbR)**<br>Bernardo Forbes Costa | Tiny working transformers in 3D. Follow the 13-step lesson, or explore: change the words, switch parts off, and watch the prediction change. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[3Blue1Brown](https://www.youtube.com/@3blue1brown)** | Visual explanations of mathematics, including linear algebra, calculus, neural networks, and transformers. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[LLMs Simply & Clearly Explained](https://www.youtube.com/watch?v=AsNTP8Kwu80&list=PLYhRPCyrSUlpqhQZ8xG1Lqo-Oy8UyOI7Y)** | Videos I've brought together to explain the mathematical ideas behind large language models. The videos belong to their respective creators. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI)**<br>Andrej Karpathy | How these models are trained and why they behave as they do. About 3.5 hours. |
