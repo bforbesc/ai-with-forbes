@@ -1,8 +1,8 @@
 # 📖 References & resources
 
-[📚 Learning hub](https://github.com/bforbesc/data-ai-with-forbes) · [🧭 Beginner guide](https://github.com/bforbesc/data-ai-with-forbes/blob/main/START_HERE.md)
+[← AI with Forbes](../README.md)
 
-Books, courses, videos, engineering articles, and resources I recommend for exploring data and AI.
+Books, courses, articles, and videos I recommend for understanding and building with AI.
 
 ## 📚 Books
 
@@ -14,16 +14,9 @@ Books, courses, videos, engineering articles, and resources I recommend for expl
 
 | Resource | Coverage |
 |---|---|
-| <img src="../assets/resource-icons/google.svg" width="28" height="28" alt="Google"> **[Google Machine Learning](https://developers.google.com/machine-learning)** | Foundational and advanced ML courses, practical guides, and glossaries. Includes introductory material, classification, clustering, and project framing. |
 | <img src="../assets/resource-icons/huggingface.svg" width="28" height="28" alt="Hugging Face"> **[Hugging Face Learn](https://huggingface.co/learn)** | Courses and notebooks on language models, agents, and machine learning. Technical tracks may assume Python and ML knowledge. |
 | 🧠 **[DeepLearning.AI courses](https://www.deeplearning.ai/courses)** | Foundational programmes and focused short courses across AI topics, with introductory and more advanced options. |
 | <img src="../assets/resource-icons/claude.svg" width="28" height="28" alt="Claude"> **[Claude Academy — AI Fluency](https://academy.claude.com/collections/ai-fluency)** | AI capabilities, limitations, and collaboration, including the 4D framework. Foundational courses and short tutorials, with a student edition. |
-
-## 🧪 Interactive demos
-
-| Resource | Coverage |
-|---|---|
-| <img src="../assets/resource-icons/tensorflow.svg" width="28" height="28" alt="TensorFlow"> **[TensorFlow Playground](https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.47609&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false)** | Explore neural-network classification in the browser by changing layers, features, and learning settings. Opens the circle-dataset configuration linked here; no coding required. |
 
 ## 🔧 Engineering & agents
 
@@ -59,6 +52,6 @@ Books, courses, videos, engineering articles, and resources I recommend for expl
 
 ---
 
-⭐ [Learning & Research stars](https://github.com/stars/bforbesc/lists/learning-research) · [📚 Learning hub](https://github.com/bforbesc/data-ai-with-forbes)
+⭐ [Learning & Research stars](https://github.com/stars/bforbesc/lists/learning-research)
 
 Linked resources remain with their original authors and providers, under their own access terms and licenses.

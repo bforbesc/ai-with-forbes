@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240" role="img" aria-labelledby="title">
-  <title id="title">Data &amp; AI with Forbes</title>
+  <title id="title">AI with Forbes</title>
   <defs>
     <clipPath id="frame"><rect x="0.5" y="0.5" width="1279" height="239" rx="12"/></clipPath>
     <linearGradient id="wash" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#edf7ef"/></linearGradient>
@@ -24,7 +24,7 @@
     <circle cx="1074" cy="118" r="22" fill="#0f8a45" opacity=".08"/>
     <circle cx="1074" cy="118" r="10" fill="#0f8a45"/>
     <rect x="58" y="91" width="4" height="58" rx="2" fill="#0f8a45"/>
-    <text x="86" y="140" fill="#0c0e0c" font-family="'IBM Plex Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="62" font-weight="600" letter-spacing="-2">Data &amp; AI with Forbes</text>
+    <text x="86" y="140" fill="#0c0e0c" font-family="'IBM Plex Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="62" font-weight="600" letter-spacing="-2">AI with Forbes</text>
   </g>
   <rect x="0.5" y="0.5" width="1279" height="239" rx="12" fill="none" stroke="#e4e7e4"/>
 </svg>
