@@ -27,6 +27,8 @@ Books, courses, articles, podcasts, and videos I recommend for understanding and
 | <img src="../assets/resource-icons/anthropic.svg" width="28" height="28" alt="Anthropic"> **[Anthropic Engineering](https://www.anthropic.com/engineering)** | Technical articles on building AI systems, agents, tools, context, and evaluation. |
 | <img src="../assets/resource-icons/anthropic.svg" width="28" height="28" alt="Anthropic"> **[Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)** | Anthropic's article on agent and workflow patterns: prompt chaining, routing, parallel steps, and model-directed tool use. |
 | <img src="../assets/resource-icons/anthropic.svg" width="28" height="28" alt="Anthropic"> **[Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)** | Deciding what goes into a limited context window. |
+| <img src="../assets/resource-icons/anthropic.svg" width="28" height="28" alt="Anthropic"> **[Scaling Managed Agents](https://www.anthropic.com/research/managed-agents)** | Decoupling the brain of an agent from its hands. |
+| <img src="../assets/resource-icons/anthropic.svg" width="28" height="28" alt="Anthropic"> **[When AI builds itself](https://www.anthropic.com/institute/recursive-self-improvement)**<br>Favaro and Clark | How AI is taking on more of AI development, and what that could lead to. |
 | 🛠️ **[What We've Learned From A Year of Building with LLMs](https://applied-llms.org/)**<br>Yan, Bischof, Frye, Husain, Liu and Shankar | Practical lessons on prompting, retrieval, evaluation, and product strategy. |
 | ✅ **[AI Evals: Everything You Need to Know](https://hamel.dev/blog/posts/evals-faq/)**<br>Hamel Husain and Shreya Shankar | Error analysis, evaluation design, and validating an AI judge. |
 | 🧩 **[skills.sh — Agent Skills Directory](https://www.skills.sh/)** | A directory of reusable skills for AI coding agents, with links to their source repositories. |
@@ -67,7 +69,9 @@ Books, courses, articles, podcasts, and videos I recommend for understanding and
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[LLMs Simply & Clearly Explained](https://www.youtube.com/watch?v=AsNTP8Kwu80&list=PLYhRPCyrSUlpqhQZ8xG1Lqo-Oy8UyOI7Y)** | Videos I've brought together to explain the mathematical ideas behind large language models. The videos belong to their respective creators. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI)**<br>Andrej Karpathy | How these models are trained and why they behave as they do. About 3.5 hours. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[AI Engineer](https://www.youtube.com/@aiDotEngineer)** | Talks from conferences for AI engineers. |
+| <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[How always-on agents work](https://www.youtube.com/watch?v=L1OBRtfPS34)**<br>Stanford CS146S | The product and infrastructure behind an always-on agent. |
 | <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[The Thinking Game](https://www.youtube.com/watch?v=d95J8yzvjbQ)** | Documentary on Demis Hassabis, DeepMind, and AlphaFold. |
+| <img src="../assets/resource-icons/youtube.svg" width="28" height="28" alt="YouTube"> **[AlphaGo – The Movie](https://www.youtube.com/watch?v=WXuK6gekU1Y)** | Documentary on the match between AlphaGo and Lee Sedol. |
 
 ## ✍ My articles
 
