@@ -2,4 +2,4 @@
 # To change the page, edit resources/index.md. Nothing here needs touching.
 title: AI with Forbes
 description: Books, courses, articles, podcasts, and videos for understanding and building with AI.
-exclude: [README.md, LICENSE, notebooks, assets/banner.svg, assets/resources-card.svg]
+exclude: [README.md, LICENSE, notebooks, assets/banner.svg, assets/resources.svg]

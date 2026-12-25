@@ -2,7 +2,7 @@
 
 My home for teaching AI: hands-on material to understand how AI works and build with it.
 
-<a href="https://bforbesc.github.io/ai-with-forbes/resources/"><img src="assets/resources-card.svg" alt="Open the resources page: books, courses, articles and videos I recommend" width="100%"></a>
+<a href="https://bforbesc.github.io/ai-with-forbes/resources/"><img src="assets/resources.svg" alt="Open the resources page: books, courses, articles and videos I recommend" width="100%"></a>
 
 ## 🎓 Modules
 
