@@ -2,7 +2,7 @@
 
 [← AI with Forbes](../README.md)
 
-Books, courses, articles, papers, and videos I recommend for understanding and building with AI.
+Books, courses, articles, and videos I recommend for understanding and building with AI.
 
 ## 📚 Books
 
@@ -37,16 +37,6 @@ Books, courses, articles, papers, and videos I recommend for understanding and b
 |---|---|
 | 🛡️ **[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)** | The main security risks in LLM applications, starting with prompt injection. |
 | ⚠️ **[The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)**<br>Simon Willison | Why private data, untrusted content, and external communication are dangerous together. |
-
-## 📄 Foundational papers
-
-| Paper | Why it matters |
-|---|---|
-| **[Attention Is All You Need](https://arxiv.org/abs/1706.03762)**<br>Vaswani et al. | The transformer architecture behind today's language models. |
-| **[Retrieval-Augmented Generation](https://arxiv.org/abs/2005.11401)**<br>Lewis et al. | The original RAG paper. |
-| **[ReAct](https://arxiv.org/abs/2210.03629)**<br>Yao et al. | Interleaving reasoning with tool use, the basis of many agents. |
-| **[Judging LLM-as-a-Judge](https://arxiv.org/abs/2306.05685)**<br>Zheng et al. | Using a model to score other models, and the biases that come with it. |
-| **[Indirect Prompt Injection](https://arxiv.org/abs/2302.12173)**<br>Greshake et al. | Attacks hidden in the content an application reads. |
 
 ## 📊 Model comparisons
 
